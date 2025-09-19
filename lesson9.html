@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: black;
+        
+        }
+        .nav-div{
+            display: flex;
+            justify-content: center;
+        }
+        .navbar {
+            color: white;
+            height: 80px;
+            width: 1400px;
+            background-color: rgb(100, 79, 79);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+            backdrop-filter: blur(50px);
+            border-radius: 50px;
+            border: 1px solid grey;
+            padding-left: 200px;
+            padding-right: 200px;
+            
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+         
+            
+        }
+         .talk-button {
+            height: 30px;
+            padding-left: 30px;
+            padding-right:30px ;
+            border-radius: 20px;
+         }
+       a{
+        text-decoration: none;
+        color: white;
+       }
+       .nav-links a:hover{
+        background-color: black;
+        border-radius: 12px;
+       }
+     button:hover{
+        background-color: rgb(155, 111, 111);
+     }
+    </style>
+</head>
+<body>
+    
+   <div class="nav-div"><!--nav bar-->
+    <nav class="navbar">
+ <h2>My portfolio</h2>
+ <div class="nav-links">
+    <a href="">About</a>
+   <a href="">Skills</a>
+   <a href="">Projects</a>
+</div>
+<button class="talk-button">
+  Let's talk
+</button>
+    </nav>
+    </div>
+</body>
+</html>
